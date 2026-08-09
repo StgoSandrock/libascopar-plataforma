@@ -262,6 +262,7 @@ svg { flex: 0 0 auto; }
 .project-status li .done { color: #64d5ae; }
 .project-status li .pending { padding: 0; color: #ffd37a; background: transparent; }
 .rules-layout { display: grid; grid-template-columns: 1fr 370px; gap: 80px; }
+.rules-layout > * { min-width: 0; }
 .rules-notice { padding: 34px; border-top: 4px solid var(--red); background: var(--paper); }
 .rules-notice > span { color: var(--red); font-size: .64rem; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
 .rules-notice h2 { margin: 10px 0; font-family: var(--font-display), Impact, sans-serif; font-size: 2.7rem; font-weight: 400; text-transform: uppercase; }
@@ -414,7 +415,10 @@ svg { flex: 0 0 auto; }
   .school-title { align-items: start; }
   .school-title h1 { font-size: 3.2rem; }
   .editorial-grid { grid-template-columns: 1fr; }
-  .rules-layout { grid-template-columns: 1fr; }
+  .rules-layout { width: 100%; grid-template-columns: minmax(0, 1fr); }
+  .rules-notice { padding: 28px 20px; }
+  .rules-notice h2 { font-size: clamp(2rem, 10vw, 2.6rem); overflow-wrap: anywhere; }
+  .rules-layout aside { padding: 24px 20px; }
   .facts-list > div { grid-template-columns: 125px 1fr; }
   .staff-login { grid-template-columns: 1fr; }
   .staff-login-brand { padding: 55px 25px; }
