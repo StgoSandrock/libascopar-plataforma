@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({ reset }: { error: Error & { digest?: string }; reset: () => void }) { return <section className="error-page"><p className="eyebrow">Algo salió mal</p><h1>No pudimos cargar esta vista.</h1><p>El detalle técnico fue registrado. Puedes intentarlo nuevamente.</p><button className="button button-primary" onClick={reset}>Intentar otra vez</button></section>; }

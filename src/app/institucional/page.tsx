@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { LockIcon } from "@/components/icons";
+import { PageHeading } from "@/components/page-heading";
+
+export const metadata: Metadata = { title: "La liga" };
+
+export default function InstitutionalPage() {
+  return <><PageHeading eyebrow="Organización" title="La liga" description="Una plataforma preparada para convertirse en la fuente digital central de LIBASCOPAR."/><section className="section shell editorial-grid"><article><p className="lead-paragraph">LIBASCOPAR organiza competencia de básquetbol escolar con ramas femenina y masculina. La nueva plataforma pone partidos, resultados y posiciones al centro de la experiencia.</p><h2>Información confirmada</h2><dl className="facts-list"><div><dt>Sitio oficial</dt><dd><a href="https://libascopar.cl/" target="_blank" rel="noreferrer">libascopar.cl ↗</a></dd></div><div><dt>Contacto</dt><dd><a href="mailto:libascopar@gmail.com">libascopar@gmail.com</a></dd></div><div><dt>Ramas visibles</dt><dd>Femenina y masculina</dd></div><div><dt>Fuente disponible</dt><dd>Temporada pública 2025</dd></div></dl><h2>Antes del lanzamiento</h2><div className="check-list"><p><span>01</span>Confirmar colegios, categorías y series 2026.</p><p><span>02</span>Cargar fixture, recintos y reglamento oficial.</p><p><span>03</span>Obtener logotipo, escudos y permisos de uso.</p><p><span>04</span>Aprobar la política de publicación de menores.</p></div></article><aside className="project-status"><p className="eyebrow">Estado de preparación</p><h2>Fundación digital lista.<br/>Datos oficiales pendientes.</h2><div className="progress"><span style={{ width: "64%" }}/></div><ul><li><span className="done">Hecho</span>Arquitectura multipágina</li><li><span className="done">Hecho</span>Motor de posiciones</li><li><span className="done">Hecho</span>Modelo de datos</li><li><span className="pending">Pendiente</span>Validación 2026</li><li><span className="pending">Pendiente</span>Activos autorizados</li></ul><Link className="button button-primary" href="/staff"><LockIcon/>Acceso staff</Link></aside></section></>;
+}

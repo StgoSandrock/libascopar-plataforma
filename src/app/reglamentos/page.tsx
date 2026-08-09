@@ -1,0 +1,8 @@
+import type { Metadata } from "next";
+import { PageHeading } from "@/components/page-heading";
+
+export const metadata: Metadata = { title: "Reglamentos" };
+
+export default function RulesPage() {
+  return <><PageHeading eyebrow="Documentación" title="Reglamentos" description="La temporada 2026 mantiene como referencia los reglamentos utilizados en 2025, hasta que LIBASCOPAR publique una actualización."/><section className="section shell rules-layout"><article><p className="lead-paragraph">La plataforma está preparada para publicar bases, circulares y reglamentos por temporada sin alterar su contenido original.</p><div className="rules-notice"><span>Referencia vigente</span><h2>Reglamentos 2025</h2><p>La organización indicó conservar los reglamentos 2025. El archivo íntegro no aparece en el dossier ni entre los documentos públicos del sitio oficial consultado, por lo que esta versión no reproduce cláusulas que no puedan verificarse.</p><a className="button button-primary" href="mailto:libascopar@gmail.com?subject=Reglamentos%20LIBASCOPAR%202025">Solicitar documento oficial</a></div></article><aside><p className="eyebrow">Control documental</p><h2>Publicación preparada</h2><dl><div><dt>Temporada</dt><dd>2025</dd></div><div><dt>Estado</dt><dd>Referencia indicada</dd></div><div><dt>Archivo</dt><dd>Pendiente de entrega</dd></div><div><dt>Próxima revisión</dt><dd>Al recibir versión oficial</dd></div></dl><p>Cuando se entregue el documento, se almacenará con fecha, versión y estado de vigencia para evitar confundir reglas históricas con futuras actualizaciones.</p></aside></section></>;
+}
